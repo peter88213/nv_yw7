@@ -1,12 +1,10 @@
-[![Download the latest release](docs/img/download-button.png)](https://github.com/peter88213/nv_yw7/raw/main/dist/nv_yw7_v5.9.2.pyz)
-[![Changelog](docs/img/changelog-button.png)](docs/changelog.md)
-[![News/Feedback](docs/img/news-button.png)](https://github.com/peter88213/novelibre/discussions)
-[![Online help](docs/img/help-button.png)](https://peter88213.github.io/nv_yw7/help/)
+[Home](https://peter88213.github.io/novelibre-en/) > nv_yw7 plugin
+
+---
 
 
-# ![Y](icons/yLogo32.png) nv_yw7
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.  
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.  
 
 *nv_yw7* is a plugin providing *.yw7* file import and export. 
 
@@ -14,7 +12,7 @@ The [novelibre](https://github.com/peter88213/novelibre/) Python program helps a
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version 5.63+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version 5.63+
 
 ## Download and install
 
@@ -25,7 +23,8 @@ Download the latest release [nv_yw7_v5.9.2.pyz](https://github.com/peter88213/nv
 - Launch *nv_yw7_v5.9.2.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_yw7_v5.9.2.pyz` (Windows), resp. `python3 nv_yw7_v5.9.2.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
