@@ -1,11 +1,11 @@
-[Project homepage](https://github.com/peter88213/nv_yw7) > User guide
+[Home](https://peter88213.github.io/novelibre-en/) > [nv_yw7 plugin](../) > User guide
 
 ---
 
 # User guide
 
 This page refers to the latest
-[nv_yw7](https://github.com/peter88213/nv_yw7/) release. 
+[nv_yw7](../) release. 
 You can open it with **Help \> yw7 plugin help**.
 
 ## Create a new *novelibre* project from a *.yw7* file
@@ -20,4 +20,4 @@ with the *novelibre* project\'s name in the project directory.
 
 ---
 
-Copyright (c) 2023 by Peter Triesberger. All rights reserved.
+Copyright (c) 2023-2026 by Peter Triesberger. All rights reserved.
